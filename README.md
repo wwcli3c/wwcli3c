@@ -9,7 +9,7 @@ I build software around AI models: the interface, the server that calls the mode
 
 ## Featured projects
 
-### [NutriLens AI](https://github.com/wwcli3c/Nutrilens_ai)
+### [NutriLens AI](https://github.com/wwcli3c/NutriLens-AI)
 
 **Estimates the nutrition in a meal from a photo.**
 A Flutter app sends the image to a Supabase Edge Function, which verifies the user and calls an OpenAI vision model. A strict JSON schema keeps the output predictable, and every estimate comes with a confidence score. The API key never reaches the app.
@@ -40,7 +40,7 @@ Speech recognition, a Cohere language model and speech synthesis are joined in o
 ### Robotics
 
 - [Robot Arm Control Panel](https://github.com/wwcli3c/Robot-Arm-Control-Panel): a web interface that saves and queues positions for a six-motor arm
-- [5-DOF Robot Arm](https://github.com/wwcli3c/5-DOF-Robot-Arm---Onshape-Design): a mechanical design in Onshape, with files for 3D printing
+- [5-DOF Robot Arm](https://github.com/wwcli3c/5-DOF-Robot-Arm-Design): a mechanical design in Onshape, with files for 3D printing
 - [Vehicle Tracking](https://github.com/wwcli3c/Object-Tracking-with-OpenCV): motion detection and ID tracking on highway video
 
 ## Experience
