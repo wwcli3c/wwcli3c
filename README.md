@@ -112,7 +112,7 @@ A concept design for a robot that picks and delivers items. CAD and planned proc
 
 <p align="center"><img src="assets/section-experience.svg" width="100%" alt="Experience"></p>
 
-| | |
+| Role or award | Where |
 |---|---|
 | **Full Stack Robotics Engineer & AI Intern** | SmartMethods, 2025 |
 | **Top 4, Roshn Hackathon** | Cityscape, among more than 250 participants |
