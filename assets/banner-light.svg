@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-label="Emad Abdulwahed. AI engineering, robotics and cybersecurity.">
+  <rect x="1" y="1" width="1198" height="218" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <g font-family="-apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="60" y="112" font-size="54" font-weight="600" fill="#1f2328">Emad Abdulwahed</text>
+    <text x="61" y="160" font-size="26" fill="#59636e">AI engineering, robotics and cybersecurity</text>
+  </g>
+  <g fill="none" stroke="#0969da" stroke-width="2">
+    <path d="M930 60 L1020 110 L930 160 M1020 110 L1120 70 M1020 110 L1120 150" opacity=".55"/>
+    <g fill="#ffffff"><circle cx="930" cy="60" r="9"/><circle cx="930" cy="160" r="9"/><circle cx="1120" cy="70" r="9"/><circle cx="1120" cy="150" r="9"/></g>
+    <circle cx="1020" cy="110" r="13" fill="#0969da"/>
+  </g>
+</svg>
